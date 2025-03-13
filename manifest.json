@@ -1,11 +1,11 @@
 {
-	"id": "ajay-update-overdue-tasks",
+	"id": "update-overdue-tasks",
 	"name": "Update Overdue Tasks",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
 	"description": "Update any overdue tasks to today",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
+	"author": "Ajaykumar Kannan",
+	"authorUrl": "https://github.com/ajaykumarkannan",
 	"fundingUrl": "https://obsidian.md/pricing",
-	"isDesktopOnly": true
+	"isDesktopOnly": false
 }
