@@ -4,7 +4,7 @@ export default class TaskDateUpdaterPlugin extends Plugin {
   async onload() {
     this.addCommand({
       id: 'update-task-dates',
-      name: 'Update Task Dates',
+      name: 'Move Overdue Tasks to Today',
       callback: () => this.updateTaskDates(),
     });
   }
