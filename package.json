@@ -1,16 +1,25 @@
 {
-	"name": "obsidian-sample-plugin",
+	"name": "obsidian-update-overdue-tasks",
 	"version": "1.0.0",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"description": "Move overdue task due dates to today across your vault.",
 	"main": "main.js",
 	"scripts": {
 		"dev": "node esbuild.config.mjs",
 		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
 		"version": "node version-bump.mjs && git add manifest.json versions.json"
 	},
-	"keywords": [],
-	"author": "",
+	"keywords": [
+		"obsidian",
+		"obsidian-plugin",
+		"tasks",
+		"todo"
+	],
+	"author": "Ajaykumar Kannan",
 	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ajaykumarkannan/obsidian-update-overdue-tasks.git"
+	},
 	"devDependencies": {
 		"@types/node": "^16.11.6",
 		"@typescript-eslint/eslint-plugin": "5.29.0",
